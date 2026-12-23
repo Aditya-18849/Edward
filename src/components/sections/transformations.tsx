@@ -42,7 +42,7 @@ export function Transformations() {
     <section id="transformations" aria-labelledby="transformations-title" className="band">
       <div className="wrap">
         <Headline id="transformations-title" lines={real ? ["Real people.", "Real progress."] : ["Built slowly.", "Seen clearly."]} />
-        {!real && <SampleTag>Sample results. Fictional clients, illustrated figures.</SampleTag>}
+        {!real && <SampleTag>Sample results. Each pair shows two different stock models.</SampleTag>}
         <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-14">
           <div data-reveal="mask" className="lg:col-span-8">
             <Compare key={item.id} item={item} onOpen={() => viewer.current?.showModal()} />
@@ -76,7 +76,10 @@ export function Transformations() {
       </div>
         <dialog ref={viewer} aria-label={`${item.displayName}, before and after`} className="h-dvh w-screen bg-obsidian text-bone">
           <div className="flex h-full flex-col p-4">
-            <button type="button" className="label min-h-11 self-end px-3 text-base" onClick={() => viewer.current?.close()}>Close</button>
+            <div className="flex items-center justify-between gap-4">
+              <p className="label text-bronze">{!real && "Sample. Two different stock models."}</p>
+              <button type="button" className="label min-h-11 px-3 text-base" onClick={() => viewer.current?.close()}>Close</button>
+            </div>
             <div className="grid min-h-0 flex-1 grid-rows-2 gap-2 sm:grid-cols-2 sm:grid-rows-1">
               {[item.before, item.after].map((a) => <div key={a.src} className="relative min-h-0"><Photo asset={a} sizes="50vw" className="!object-contain" /></div>)}
             </div>

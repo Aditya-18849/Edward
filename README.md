@@ -110,7 +110,10 @@ turned away. Never caption a model as Edward or as a real client. Set them in `s
 | `people-plates.jpg` | https://unsplash.com/photos/FP7cfYPPUKM |
 | `people-flex.jpg` | https://unsplash.com/photos/q17MCCiBv2c |
 | `people-portrait.jpg` | https://unsplash.com/photos/RKeyc-Tg3x4 |
-| `people-marcus.jpg` | https://unsplash.com/photos/yZhacbf3Vzw |
-| `people-daniel.jpg` | https://unsplash.com/photos/2F6MPKEkrBQ |
-| `people-andre.jpg` | https://unsplash.com/photos/0DbeC_XYO7c |
 | `people-luis.jpg` | https://unsplash.com/photos/-M6D9Df-yQ0 |
+| `pair-marcus-before.jpg` | https://unsplash.com/photos/6amw9HraUE4 |
+| `pair-marcus-after.jpg` | https://unsplash.com/photos/_nUKpvm9I0w |
+| `pair-daniel-before.jpg` | https://unsplash.com/photos/B5mXMb-82WI |
+| `pair-daniel-after.jpg` | https://unsplash.com/photos/2F6MPKEkrBQ |
+| `pair-andre-before.jpg` | https://unsplash.com/photos/JX8K4qAFhLM |
+| `pair-andre-after.jpg` | https://unsplash.com/photos/0DbeC_XYO7c |
