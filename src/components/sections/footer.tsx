@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { demoContact } from "@/content/demo";
 import { consultationLabel, nav, site } from "@/content/site";
 import { XMark } from "../ui/x-frame";
 
@@ -21,11 +22,11 @@ export function Footer() {
         <ul>
           {site.contactEmail && <li><a className={link} href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></li>}
           {site.contactPhone && <li><a className={link} href={`tel:${site.contactPhone.replace(/[^+\d]/g, "")}`}>{site.contactPhone}</a></li>}
-          {!site.contactEmail && !site.contactPhone && site.showPreviews && <li className="flex min-h-11 items-center text-muted">Contact details to be added</li>}
+          {!site.contactEmail && !site.contactPhone && site.demo && demoContact.map((c) => <li key={c} className="flex min-h-11 items-center text-muted">{c} (sample)</li>)}
           <li><Link className={link} href="/privacy">Privacy policy</Link></li>
         </ul>
       </div>
-      <p className="wrap pb-8 text-sm text-muted">© {new Date().getFullYear()} XFrame Athletics. All rights reserved.</p>
+      <p className="wrap pb-8 text-sm text-muted">© {new Date().getFullYear()} XFrame Athletics. All rights reserved.{site.demo && " Demo website: client results, reviews and contact details are invented samples."}</p>
     </footer>
   );
 }

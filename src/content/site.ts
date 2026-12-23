@@ -61,10 +61,10 @@ export const site = {
   contactPhone: null as string | null,
 
   /**
-   * Shows labelled preview layouts where client material is still missing.
-   * Set to false before launch: the testimonials section then disappears until real ones exist.
+   * Demo mode fills missing material with the invented samples in `demo.ts`, labels them, and keeps the site out of
+   * search engines. Real content always replaces the samples. Set to false before launch.
    */
-  showPreviews: true,
+  demo: true,
 
   /** Verified figures only. Entries with a null value are not rendered. */
   stats: [

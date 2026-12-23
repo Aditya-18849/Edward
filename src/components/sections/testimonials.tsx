@@ -1,19 +1,16 @@
 "use client";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { site, testimonials, type Testimonial } from "@/content/site";
+import { demoTestimonials } from "@/content/demo";
+import { site, testimonials } from "@/content/site";
 import { Headline } from "../ui/headline";
 import { Photo } from "../ui/photo";
+import { SampleTag } from "../ui/sample-tag";
 import { XMark } from "../ui/x-frame";
-
-const previews: Testimonial[] = [
-  { id: "p1", name: "Client name or identifier", quote: "A client's own words will sit here, exactly as they wrote them." },
-  { id: "p2", name: "Client name or identifier", quote: "Only quotes given with written permission will be published." },
-];
 
 export function Testimonials() {
   const real = testimonials.length > 0;
-  const items = real ? testimonials : site.showPreviews ? previews : [];
+  const items = real ? testimonials : site.demo ? demoTestimonials : [];
   const [[index, dir], setPage] = useState([0, 1]);
   if (!items.length) return null;
   const go = (d: number) => setPage(([i]) => [(i + d + items.length) % items.length, d]);
@@ -24,7 +21,7 @@ export function Testimonials() {
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <Headline id="testimonials-title" lines={["Progress speaks."]} />
-          {!real && <p className="label border border-bronze px-3 py-1.5 text-bronze">Preview layout. Not real reviews.</p>}
+          {!real && <SampleTag>Sample reviews. Not from real clients.</SampleTag>}
         </div>
         <div className="relative mt-12 grid min-h-[24rem] items-center lg:mt-16 lg:min-h-[26rem]" aria-live="polite">
           <AnimatePresence mode="popLayout" initial={false} custom={dir}>
@@ -38,7 +35,7 @@ export function Testimonials() {
                 {t.photo ? <Photo asset={t.photo} sizes="25vw" /> : <XMark className="absolute inset-0 m-auto h-1/2 text-ash" />}
               </div>
               <div className="self-center lg:col-span-9">
-                <blockquote className="text-[clamp(1.5rem,3.4vw,3.25rem)] font-medium leading-tight tracking-tight">{real ? `“${t.quote}”` : t.quote}</blockquote>
+                <blockquote className="text-[clamp(1.5rem,3.4vw,3.25rem)] font-medium leading-tight tracking-tight">“{t.quote}”</blockquote>
                 <figcaption className="mt-6 text-lg text-bronze">{t.name}{t.rating && <span className="ml-4 text-bone">Rated {t.rating} out of 5</span>}</figcaption>
               </div>
             </motion.figure>

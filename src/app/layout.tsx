@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Manrope, Space_Grotesk } from "next/font/google";
+import { site } from "@/content/site";
 import "./globals.css";
 
 const anton = Anton({ weight: "400", subsets: ["latin"], variable: "--anton" });
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || process.env.URL || "http://localhost:3000"),
   title: { default: "XFrame Athletics | Edward Perez, physique coach", template: "%s | XFrame Athletics" },
   description,
+  robots: site.demo ? { index: false, follow: false } : undefined,
   openGraph: { title: "XFrame Athletics", description, type: "website", siteName: "XFrame Athletics" },
 };
 export const viewport: Viewport = { themeColor: "#090a0b" };

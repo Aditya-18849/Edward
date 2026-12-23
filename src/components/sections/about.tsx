@@ -1,3 +1,4 @@
+import { demoPortrait } from "@/content/demo";
 import { about, edward, site, stock } from "@/content/site";
 import { Headline } from "../ui/headline";
 import { Photo } from "../ui/photo";
@@ -7,9 +8,9 @@ export function About() {
     <section id="about" aria-labelledby="about-title" className="bg-coal">
       <div className="grid lg:grid-cols-12">
         <div data-reveal="mask" className="relative min-h-[110vw] sm:min-h-[80vw] lg:col-span-5 lg:min-h-[56rem]">
-          <Photo asset={edward.portrait ?? stock.portrait} sizes="(min-width: 1024px) 42vw, 100vw" />
+          <Photo asset={edward.portrait ?? (site.demo ? demoPortrait : stock.portrait)} sizes="(min-width: 1024px) 42vw, 100vw" />
           <div className="absolute inset-0 bg-linear-to-t from-coal via-transparent to-transparent" />
-          {!edward.portrait && site.showPreviews && <p className="label absolute left-5 top-5 bg-obsidian px-3 py-2">Edward&apos;s portrait goes here</p>}
+          {!edward.portrait && site.demo && <p className="label absolute left-5 top-5 bg-obsidian px-3 py-2">Illustration, not Edward</p>}
         </div>
         <div className="relative px-5 pb-20 lg:col-span-7 lg:flex lg:flex-col lg:justify-center lg:py-28 lg:pl-0 lg:pr-[4vw]">
           {/* The headline crosses the portrait's edge */}

@@ -65,6 +65,9 @@ On a host other than Netlify or Vercel, make sure the proxy overwrites `x-real-i
 
 Everything editable is in `src/content/site.ts`. Unverified items are `null`, `false` or empty, and stay hidden.
 
+The site is in **demo mode**: `src/content/demo.ts` supplies invented clients, reviews and contact details, each labelled as a
+sample. Real content replaces them section by section.
+
 | Before launch | Setting |
 | --- | --- |
 | Edward's photographs (files go in `public/media`) | `edward` |
@@ -75,7 +78,7 @@ Everything editable is in `src/content/site.ts`. Unverified items are `null`, `f
 | Contact email and phone | `site.contactEmail`, `site.contactPhone` |
 | Biography, philosophy and bodybuilding journey | `about` |
 | FAQ answers | `faq` |
-| Hide preview layouts | `site.showPreviews: false` |
+| Remove the invented samples and allow search engines | `site.demo: false` |
 | Privacy policy: have it reviewed, and bump the version on any change | `src/app/privacy/page.tsx`, `privacy.version` |
 
 ## How enquiries are protected
