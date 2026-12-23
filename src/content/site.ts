@@ -10,8 +10,8 @@ export type Asset = { src: string; alt: string; width: number; height: number; p
  * Every photograph on the site. Put files in /public/media and describe them here.
  *
  * `edward` holds genuine photographs of Edward and stays null until he supplies them.
- * `stock` is licensed temporary imagery (Unsplash, sources in the README). It shows places and
- * equipment only, never a person, so it cannot be mistaken for Edward or a client.
+ * `stock` is licensed temporary imagery (Unsplash, sources in the README). People in it are
+ * anonymous models with their faces turned away. Never caption one as Edward or as a real client.
  */
 export const edward: Record<"hero" | "portrait" | "closing", Asset | null> = {
   // Example: { src: "/media/hero.jpg", alt: "Edward Perez, back double biceps pose", width: 2000, height: 2500, position: "50% 20%" }
@@ -38,10 +38,10 @@ export const challengeImages: Record<string, Asset> = {
 
 /** Keyed by program id. A program without a photograph shows its drawn X instead. */
 export const programImages: Record<string, Asset | undefined> = {
-  "weight-loss": media("program-conditioning", 1300, 1952, "Conditioning track in a dark training hall", "50% 60%"),
-  "muscle-building": media("program-muscle", 1700, 1059, "Loaded dumbbell on a dark floor"),
-  recomposition: media("program-recomposition", 1700, 1100, "Row of dumbbells in low light", "45% 50%"),
-  "workout-plans": media("program-plans", 1300, 1949, "Barbells racked in order of weight"),
+  "weight-loss": media("people-pullup", 1300, 1950, "Man seen from behind at the top of a pull-up", "50% 12%"),
+  "muscle-building": media("people-press", 1600, 1067, "Two hands pressing dumbbells overhead", "16% 50%"),
+  recomposition: media("people-flex", 1800, 2580, "Man flexing his back and arms in low light", "50% 18%"),
+  "workout-plans": media("people-plates", 1600, 1067, "Hands lifting a dumbbell from the rack", "62% 50%"),
   nutrition: media("challenge-nutrition", 1100, 1601, "Plated chicken and vegetables"),
 };
 

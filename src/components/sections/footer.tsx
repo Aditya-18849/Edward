@@ -26,7 +26,7 @@ export function Footer() {
           <li><Link className={link} href="/privacy">Privacy policy</Link></li>
         </ul>
       </div>
-      <p className="wrap pb-8 text-sm text-muted">© {new Date().getFullYear()} XFrame Athletics. All rights reserved.{site.demo && " Demo website: client results, reviews and contact details are invented samples."}</p>
+      <p className="wrap pb-8 text-sm text-muted">© {new Date().getFullYear()} XFrame Athletics. All rights reserved.{site.demo && " Demo website: client results, reviews and contact details are invented samples. People pictured are stock models."}</p>
     </footer>
   );
 }

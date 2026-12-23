@@ -21,7 +21,7 @@ export function Testimonials() {
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <Headline id="testimonials-title" lines={["Progress speaks."]} />
-          {!real && <SampleTag>Sample reviews. Not from real clients.</SampleTag>}
+          {!real && <SampleTag>Sample reviews. Stock models, not clients.</SampleTag>}
         </div>
         <div className="relative mt-12 grid min-h-[24rem] items-center lg:mt-16 lg:min-h-[26rem]" aria-live="polite">
           <AnimatePresence mode="popLayout" initial={false} custom={dir}>

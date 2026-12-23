@@ -2,13 +2,14 @@ import type { Asset, Testimonial, Transformation } from "./site";
 
 /**
  * INVENTED SAMPLE CONTENT, shown only while `site.demo` is true and always labelled as a sample.
- * None of these people exist. The figures are drawings, so no real person is presented as a client or as Edward.
+ * None of these people exist. Photographs are licensed stock of anonymous models, faces turned away.
+ * Before/after figures stay drawn: a pair of different men would be a faked result.
  */
 const figure = (id: string, stage: "before" | "after", who: string): Asset => ({
   src: `/media/demo-${id}-${stage}.jpg`, alt: `Illustrated figure, ${who} ${stage} coaching (sample)`, width: 1500, height: 1200,
 });
 
-export const demoPortrait: Asset = { src: "/media/demo-portrait.jpg", alt: "Illustrated figure standing in a gym", width: 1400, height: 2102 };
+export const demoPortrait: Asset = { src: "/media/people-portrait.jpg", alt: "Man in a dark gym, seen from behind (stock model)", width: 1400, height: 2100, position: "50% 60%" };
 
 export const demoTransformations: Transformation[] = [
   {
@@ -31,11 +32,13 @@ export const demoTransformations: Transformation[] = [
   },
 ];
 
+const model = (id: string, position: string): Asset => ({ src: `/media/people-${id}.jpg`, alt: "Stock model seen from behind", width: 1200, height: 800, position });
+
 export const demoTestimonials: Testimonial[] = [
-  { id: "d1", name: "Marcus T.", quote: "I stopped guessing. Every session had a reason, and by week eight my shirts fit differently.", rating: 5 },
-  { id: "d2", name: "Daniel R.", quote: "I had trained for six years without a plan. Having one changed my shoulders more than all six put together.", rating: 5 },
-  { id: "d3", name: "Andre K.", quote: "The scale hardly moved, and I nearly panicked. Then I saw the photos side by side.", rating: 4 },
-  { id: "d4", name: "Luis M.", quote: "Two kids and a night shift. Three days a week was enough once the three days made sense.", rating: 5 },
+  { id: "d1", name: "Marcus T.", photo: model("marcus", "50% 50%"), quote: "I stopped guessing. Every session had a reason, and by week eight my shirts fit differently.", rating: 5 },
+  { id: "d2", name: "Daniel R.", photo: model("daniel", "56% 50%"), quote: "I had trained for six years without a plan. Having one changed my shoulders more than all six put together.", rating: 5 },
+  { id: "d3", name: "Andre K.", photo: model("andre", "42% 50%"), quote: "The scale hardly moved, and I nearly panicked. Then I saw the photos side by side.", rating: 4 },
+  { id: "d4", name: "Luis M.", photo: model("luis", "48% 50%"), quote: "Two kids and a night shift. Three days a week was enough once the three days made sense.", rating: 5 },
 ];
 
 /** Reserved for examples: neither can reach a real person. */

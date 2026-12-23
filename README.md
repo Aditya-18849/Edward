@@ -92,7 +92,8 @@ sample. Real content replaces them section by section.
 ## Temporary photographs
 
 The images in `public/media` are free to use commercially under the [Unsplash License](https://unsplash.com/license). They
-were colour graded to match the site, and show places and equipment only. Set them in `stock`, `challengeImages` and
+were colour graded to match the site, and show places, equipment and anonymous models with their faces
+turned away. Never caption a model as Edward or as a real client. Set them in `stock`, `challengeImages` and
 `programImages`.
 
 | File | Source |
@@ -103,8 +104,13 @@ were colour graded to match the site, and show places and equipment only. Set th
 | `challenge-structure.jpg` | https://unsplash.com/photos/A9idegtvLKc |
 | `challenge-nutrition.jpg` | https://unsplash.com/photos/9TogNg01qzI |
 | `challenge-progress.jpg` | https://unsplash.com/photos/-1GI_FL-8Uw |
-| `program-conditioning.jpg` | https://unsplash.com/photos/LRuCw4gGMps |
-| `program-muscle.jpg` | https://unsplash.com/photos/JWK2H-2qz1Y |
-| `program-recomposition.jpg` | https://unsplash.com/photos/m4Jqyv5VwqY |
-| `program-plans.jpg` | https://unsplash.com/photos/gnJqUTCPzzg |
 | `closing-barbell.jpg` | https://unsplash.com/photos/Yuv-iwByVRQ |
+| `people-pullup.jpg` | https://unsplash.com/photos/sHfo3WOgGTU |
+| `people-press.jpg` | https://unsplash.com/photos/WH-RyVhNEes |
+| `people-plates.jpg` | https://unsplash.com/photos/FP7cfYPPUKM |
+| `people-flex.jpg` | https://unsplash.com/photos/q17MCCiBv2c |
+| `people-portrait.jpg` | https://unsplash.com/photos/RKeyc-Tg3x4 |
+| `people-marcus.jpg` | https://unsplash.com/photos/yZhacbf3Vzw |
+| `people-daniel.jpg` | https://unsplash.com/photos/2F6MPKEkrBQ |
+| `people-andre.jpg` | https://unsplash.com/photos/0DbeC_XYO7c |
+| `people-luis.jpg` | https://unsplash.com/photos/-M6D9Df-yQ0 |
